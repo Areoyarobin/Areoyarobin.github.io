@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Areoya Emmanuel · Shopify Web Designer</title>
+<style>
+:root{--bg:#faf8f5;--fg:#1c1b1a;--mute:#6b6762;--card:#fff;--line:#e6e1da;--accent:#2f6b4f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--fg:#f1eee9;--mute:#a29d95;--card:#1d1c1b;--line:#2d2b29;--accent:#6fc79a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151514;--fg:#f1eee9;--mute:#a29d95;--card:#1d1c1b;--line:#2d2b29;--accent:#6fc79a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:48px 22px 64px}
+.tag{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h1{font-size:clamp(38px,9vw,60px);line-height:1.05;margin:0 0 16px;font-weight:600}
+.lead{font-size:19px;color:var(--mute);margin:0 0 40px}
+h2{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:44px 0 16px;font-weight:600}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+ol{padding:0;margin:0;list-style:none;counter-reset:s}
+li{counter-increment:s;display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+li:before{content:counter(s);font-family:system-ui,sans-serif;color:var(--accent);font-weight:700;min-width:22px}
+li b{display:block}
+li span{color:var(--mute);font-size:15px}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<p class="tag">Portfolio</p>
+<h1>Areoya Emmanuel</h1>
+<p class="lead">Shopify web designer focused on clean, fast and easy-to-shop storefronts that help products sell.</p>
+
+<h2>About</h2>
+<p>I design Shopify stores around one question: how easily can a visitor find a product, trust the store and check out? I care about clear layout, readable typography and mobile-first pages, because most shoppers browse on their phones.</p>
+
+<h2>What I design</h2>
+<div class="grid">
+<div class="card"><h3>Store design</h3><p>Homepage, collection and product page layouts that guide visitors toward purchase.</p></div>
+<div class="card"><h3>Theme customization</h3><p>Adapting Shopify themes to a brand’s colors, fonts and tone without clutter.</p></div>
+<div class="card"><h3>Product pages</h3><p>Clear photos, concise copy, visible pricing and a strong add-to-cart area.</p></div>
+<div class="card"><h3>Mobile experience</h3><p>Thumb-friendly navigation, quick loading and a simple checkout path.</p></div>
+</div>
+
+<h2>How I work</h2>
+<ol>
+<li><div><b>Understand the brand</b><span>Who the customers are, what is being sold and what the store must achieve.</span></div></li>
+<li><div><b>Structure first</b><span>Map navigation, collections and page hierarchy before choosing visuals.</span></div></li>
+<li><div><b>Design and refine</b><span>Build consistent layouts, then test them on mobile and desktop.</span></div></li>
+<li><div><b>Launch and improve</b><span>Check speed and usability, then adjust based on how shoppers behave.</span></div></li>
+</ol>
+
+<footer>Areoya Emmanuel · Shopify Web Designer<br>Contact details are included in my application.</footer>
+</main>
+</body>
+  </html>
