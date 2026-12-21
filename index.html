@@ -115,6 +115,41 @@
     .footer-name{color:#f4f5ef}
     @media(max-width:560px){.profile-panel{background:linear-gradient(145deg,#263c2d,#17231c)}}
 
+
+    /* Art direction: sculptural 3D / editorial dark */
+    .hero{grid-template-columns:1.05fr .95fr;gap:34px;padding-top:78px;min-height:690px}
+    .hero h1{font-size:clamp(53px,7.1vw,91px);max-width:760px}
+    .hero h1 em{color:#c4f36b;text-shadow:0 0 32px #c4f36b18}
+    .hero-copy{max-width:550px;color:#b7c1b9}
+    .visual{min-height:520px;isolation:isolate;perspective:1100px;overflow:visible}
+    .scene-glow{position:absolute;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle,#6be58a25 0,#2acb6b12 38%,transparent 72%);filter:blur(15px);z-index:0}
+    .sculpture{position:absolute;width:390px;height:390px;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-28deg);animation:sculptureFloat 10s ease-in-out infinite;z-index:1}
+    .sculpture-core{position:absolute;inset:119px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#d8ff9a 0,#45df78 18%,#087a43 56%,#052b1c 100%);box-shadow:inset -18px -20px 35px #001c12a8,inset 12px 10px 20px #e5ffc45c,0 0 65px #35e77b44;transform:translateZ(24px)}
+    .ring{position:absolute;inset:42px;border-radius:50%;border:23px solid transparent;transform-style:preserve-3d;box-shadow:0 14px 24px #0008,inset 0 5px 8px #d7ff9144}
+    .ring-one{border-top-color:#a4ff6d;border-right-color:#16c96a;border-bottom-color:#087a46;border-left-color:#38e68a;transform:rotateX(68deg) rotateZ(20deg) translateZ(15px)}
+    .ring-two{inset:70px;border-width:18px;border-top-color:#0a6c42;border-right-color:#4ef18b;border-bottom-color:#b8ff79;border-left-color:#0a9c55;transform:rotateY(68deg) rotateZ(-34deg) translateZ(36px)}
+    .ring-three{inset:12px;border-width:10px;border-top-color:#2ee47b;border-right-color:#b5ff7a;border-bottom-color:#075b39;border-left-color:#25b969;transform:rotateX(74deg) rotateY(32deg) rotateZ(70deg) translateZ(-22px);opacity:.9}
+    .orbit-dot{position:absolute;width:27px;height:27px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#eaffba,#38e87c 45%,#08743f);box-shadow:0 0 24px #43ef89;top:31px;right:62px;transform:translateZ(70px)}
+    @keyframes sculptureFloat{0%,100%{transform:rotateX(58deg) rotateZ(-28deg) translateY(0)}50%{transform:rotateX(54deg) rotateZ(-18deg) translateY(-13px)}}
+    .visual-caption-card{position:absolute;z-index:3;left:0;bottom:12px;width:255px;padding:19px 20px;background:linear-gradient(145deg,#1d2820ed,#101713f2);border:1px solid #8bdc7545;border-radius:15px;box-shadow:0 20px 50px #0008;backdrop-filter:blur(14px)}
+    .visual-index,.visual-foot{display:block;font:9px "DM Mono",monospace;letter-spacing:.12em;color:#9eafa1}
+    .visual-caption-card strong{display:block;margin:16px 0 20px;font-size:25px;line-height:1.05;letter-spacing:-.06em;color:#f4f5ef}
+    .visual-caption-card strong em{font-family:"Playfair Display",serif;color:#c4f36b}
+    .visual-foot{border-top:1px solid #ffffff1c;padding-top:12px;font-size:8px}
+    .visual-foot b{float:right;color:#c4f36b;font-size:13px}
+    .visual-chip{position:absolute;z-index:4;padding:9px 12px;border:1px solid #c4f36b4d;border-radius:99px;background:#121a15dd;color:#dff5d8;font:9px "DM Mono",monospace;letter-spacing:.1em;box-shadow:0 8px 24px #0005}
+    .visual-chip i{font-style:normal;color:#c4f36b;margin:0 3px}
+    .chip-top{right:-2px;top:64px}.chip-bottom{right:2px;bottom:57px}
+    .focus-card,.work-card{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+    .focus-card:hover,.work-card:hover{transform:translateY(-6px);border-color:#8bcf6b;box-shadow:0 18px 40px #0005}
+    .work-card:before{border-color:#c4f36b26;box-shadow:0 0 0 22px #c4f36b08,0 0 0 44px #c4f36b04}
+    .work-card:after{color:#c4f36b8a}
+    .stat,.milestones,.contact-panel{box-shadow:0 18px 45px #0002}
+    .contact-panel{background:radial-gradient(circle at 90% 10%,#d7ff9140,transparent 32%),linear-gradient(125deg,#b9ef6a,#69c99b)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:65px}.visual{min-height:490px;max-width:600px;width:100%;margin:0 auto}.sculpture{width:350px;height:350px}.sculpture-core{inset:107px}.ring{inset:38px}.ring-two{inset:63px}.ring-three{inset:10px}}
+    @media(max-width:560px){.hero{gap:12px}.visual{min-height:405px}.sculpture{width:285px;height:285px}.sculpture-core{inset:88px}.ring{inset:30px;border-width:17px}.ring-two{inset:52px;border-width:14px}.ring-three{inset:8px;border-width:8px}.orbit-dot{width:20px;height:20px;top:22px;right:45px}.visual-caption-card{left:0;bottom:0;width:220px;padding:15px}.visual-caption-card strong{font-size:22px;margin:12px 0 15px}.chip-top{right:-4px;top:30px}.chip-bottom{right:-3px;bottom:25px;font-size:8px}}
+    @media(prefers-reduced-motion:reduce){.sculpture{animation:none}}
+
   </style>
 </head>
 <body>
@@ -124,12 +159,12 @@
     <header class="hero wrap">
       <div>
         <div class="eyebrow">A curious mind. A digital builder.</div>
-        <h1>Making ideas<br>feel <em>possible.</em></h1>
+        <h1>Building digital<br>experiences with <em>purpose.</em></h1>
         <p class="hero-copy">I'm <strong>Areoya Emmanuel Ayoade</strong> — a multidisciplinary creative exploring the intersection of technology, communication, digital experiences and bold ideas.</p>
         <div class="buttons"><a class="btn primary" href="#work">Explore my world <span>↗</span></a><a class="btn outline" href="#about">A little about me</a></div>
         <div class="availability"><i></i> Open to meaningful opportunities & collaborations</div>
       </div>
-      <div class="visual" aria-label="Professional overview of Areoya’s work"><div class="profile-panel"><div class="profile-panel-top"><span class="profile-mark">A.</span><span class="profile-index">PERSONAL BRAND / 2026</span></div><div class="profile-panel-main"><div class="profile-kicker">CREATIVE TECHNOLOGY & STRATEGY</div><h2>Ideas into<br><em>experiences.</em></h2><p>Connecting technology, communication and creative thinking to build useful digital experiences.</p></div><div class="profile-tags"><span>Digital products</span><span>Creative strategy</span><span>Communication</span></div><div class="profile-panel-foot"><span>AREOYA EMMANUEL AYOADE</span><span>INDEPENDENT / OPEN TO COLLABORATE</span></div></div></div>
+      <div class="visual" aria-label="Three-dimensional abstract green sculpture representing creativity and technology"><div class="scene-glow"></div><div class="sculpture" aria-hidden="true"><div class="sculpture-core"></div><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="ring ring-three"></div><div class="orbit-dot"></div></div><div class="visual-caption-card"><span class="visual-index">01 / CREATIVE TECHNOLOGY</span><strong>Ideas deserve<br><em>great execution.</em></strong><span class="visual-foot">AREOYA EMMANUEL AYOADE <b>↗</b></span></div><div class="visual-chip chip-top">DESIGN <i>×</i> TECHNOLOGY</div><div class="visual-chip chip-bottom">BUILT TO MAKE AN IMPACT</div></div>
     </header>
     <div class="ticker"><div class="ticker-track"><span>Technology <b>✳</b></span><span>Creative strategy <b>✳</b></span><span>Language & ideas <b>✳</b></span><span>Digital experiences <b>✳</b></span><span>Entrepreneurship <b>✳</b></span></div></div>
     <section id="about"><div class="wrap"><div class="section-top"><div><div class="label">01 / The person behind the ideas</div><h2 class="section-title">A little bit analytical.<br><em>A lot imaginative.</em></h2></div><p class="section-intro">I like asking better questions, learning how things work and finding ways to turn knowledge into something useful.</p></div>
