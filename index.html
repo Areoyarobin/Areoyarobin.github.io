@@ -150,6 +150,24 @@
     @media(max-width:560px){.hero{gap:12px}.visual{min-height:405px}.sculpture{width:285px;height:285px;margin-left:-142.5px;margin-top:-142.5px}.sculpture-core{inset:88px}.ring{inset:30px;border-width:17px}.ring-two{inset:52px;border-width:14px}.ring-three{inset:8px;border-width:8px}.orbit-dot{width:20px;height:20px;top:22px;right:45px}.visual-caption-card{left:0;bottom:0;width:220px;padding:15px}.visual-caption-card strong{font-size:22px;margin:12px 0 15px}.chip-top{right:-4px;top:30px}.chip-bottom{right:-3px;bottom:25px;font-size:8px}}
     @media(prefers-reduced-motion:reduce){.sculpture{animation:none}}
 
+  
+    /* HERO DISPLAY REFINEMENT — make the 3D sculpture unmistakable */
+    .visual{min-height:560px;perspective:1200px;isolation:isolate;overflow:visible}
+    .scene-glow{width:480px;height:480px;background:radial-gradient(circle,#9bff7a38 0,#39d97920 34%,#0a6e3c0d 58%,transparent 74%);filter:blur(9px)}
+    .sculpture{width:460px;height:460px;margin-left:-230px;margin-top:-230px;filter:drop-shadow(0 34px 38px #0009)}
+    .sculpture-core{inset:135px;background:radial-gradient(circle at 30% 25%,#edffc8 0,#a5ff75 12%,#35db72 32%,#087a43 66%,#031b12 100%);box-shadow:inset -22px -24px 38px #00180fa8,inset 13px 12px 24px #efffc77a,0 0 82px #49f28a70}
+    .ring{border-width:27px;box-shadow:0 20px 30px #0009,inset 0 7px 12px #d7ff9160}
+    .ring-one{inset:38px;border-width:26px}
+    .ring-two{inset:83px;border-width:22px}
+    .ring-three{inset:5px;border-width:13px;opacity:1}
+    .orbit-dot{width:32px;height:32px;box-shadow:0 0 34px #43ef89,0 0 70px #43ef8955}
+    .visual-caption-card{left:-5px;bottom:0;width:270px;box-shadow:0 24px 65px #000b}
+    .visual-chip{z-index:5;box-shadow:0 12px 32px #0008}
+    .chip-top{right:-8px;top:45px}
+    .chip-bottom{right:-4px;bottom:40px}
+    @media(max-width:800px){.visual{min-height:480px}.sculpture{width:420px;height:420px;margin-left:-210px;margin-top:-210px}.scene-glow{width:440px;height:440px}}
+    @media(max-width:560px){.visual{min-height:390px}.sculpture{width:330px;height:330px;margin-left:-165px;margin-top:-165px}.sculpture-core{inset:102px}.ring{border-width:20px}.ring-one{inset:29px;border-width:19px}.ring-two{inset:59px;border-width:16px}.ring-three{inset:4px;border-width:9px}.scene-glow{width:350px;height:350px}.visual-caption-card{width:225px;padding:14px 15px}.visual-caption-card strong{font-size:21px}.chip-top{right:-4px;top:23px}.chip-bottom{right:-2px;bottom:23px}}
+
   </style>
 </head>
 <body>
