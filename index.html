@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ed">
+  <meta name="theme-color" content="#101312">
   <meta name="description" content="Areoya Emmanuel Ayoade — creative technologist, digital strategist and multidisciplinary builder exploring technology, communication and meaningful digital experiences.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Areoya Emmanuel Ayoade — Creative Technologist & Strategist">
@@ -33,6 +33,88 @@
     @media(max-width:800px){.hero{grid-template-columns:1fr;gap:25px;padding-top:72px}.visual{min-height:390px}.hero h1{max-width:680px}.about{gap:35px}.focus-grid{grid-template-columns:repeat(2,1fr)}.section-top{display:block}.section-intro{margin-top:17px}.milestones{grid-template-columns:repeat(2,1fr)}.milestone:nth-child(2){border-right:0}.milestone:nth-child(-n+2){border-bottom:1px solid var(--line)}}
     @media(max-width:560px){.wrap{width:calc(100% - 34px)}.navin{height:68px;gap:10px}.links{gap:11px;font-size:10px;flex:1;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;justify-content:flex-end}.links::-webkit-scrollbar{display:none}.links a:nth-child(2),.links a:nth-child(3){display:inline}.navcta{padding:7px 10px;flex-shrink:0}.hero{padding:65px 0 50px;min-height:auto}.hero h1{font-size:clamp(49px,14vw,72px)}.hero-copy{font-size:16px}.visual{min-height:340px}.hero-card{width:280px;min-height:310px}.monogram{font-size:94px}.orbit{width:330px}.sticker{right:4px;top:24px;width:88px;height:88px;font-size:9px}.floating{left:0;bottom:18px}.ticker-track{justify-content:flex-start;gap:25px}.ticker-track span{flex-shrink:0}section{padding:65px 0}.about{grid-template-columns:1fr;gap:25px}.about-text{font-size:16px}.focus-grid,.work-grid,.journey{grid-template-columns:1fr}.focus-card{min-height:185px}.focus-card h3{margin-top:25px}.work-card{min-height:245px}.milestone{padding:18px 14px}.milestone strong{font-size:20px}.contact-panel{grid-template-columns:1fr;align-items:start}.contact-panel .btn{justify-self:start}footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  
+    /* Alternate direction: dark editorial / electric green */
+    :root{--paper:#101312;--white:#171d1a;--ink:#f4f5ef;--muted:#aab5ad;--blue:#c4f36b;--blue2:#26351e;--orange:#8ed9b1;--yellow:#d7ff91;--line:#303b34;--lav:#1c2922;--green:#1b3027;--night:#090e0c;--night2:#171f1a}
+    body{background:var(--paper);color:var(--ink)}
+    .nav{background:rgba(16,19,18,.9);border-bottom-color:#ffffff14}
+    .brand .dot{color:var(--blue)}
+    .links{color:#aab5ad}
+    .navcta{border-color:#52634b;color:var(--ink)}
+    .navcta:hover{border-color:var(--blue);color:var(--blue)}
+    .eyebrow,.label,.profile-kicker{color:var(--blue)}
+    .eyebrow:before{background:var(--orange)}
+    .hero h1 em,.section-title em{color:var(--blue)}
+    .hero-copy,.section-intro,.about-text,.disclaimer{color:var(--muted)}
+    .primary{background:var(--blue);color:#121710;box-shadow:0 10px 30px #c4f36b20}
+    .primary:hover{background:#d7ff91;color:#121710}
+    .outline{border-color:#526057;color:var(--ink)}
+    .outline:hover{border-color:var(--blue);color:var(--blue)}
+    .availability{color:var(--muted)}
+    .orbit,.orbit:before,.orbit:after{border-color:#c4f36b26}
+    .profile-panel{background:linear-gradient(145deg,#263c2d,#17231c);border-color:#52634b;box-shadow:0 28px 65px #0008}
+    .profile-panel:before{border-color:#c4f36b35}
+    .profile-mark{color:var(--blue)}
+    .profile-panel-main h2 em{color:var(--blue)}
+    .profile-panel-main p,.profile-index,.profile-panel-foot{color:#b8c5ba}
+    .profile-tags span{background:#1b2a20;border-color:#465b48;color:#dce8dc}
+    .sticker{background:var(--blue);color:#121710}
+    .floating{background:#1b241e;border-color:#39483c;color:var(--ink)}
+    .floating span{color:var(--blue)}
+    .ticker{background:#080d0a;color:#edf4e9;border-top:1px solid #ffffff0d;border-bottom:1px solid #ffffff0d}
+    section{border-bottom-color:var(--line)}
+    .stat{background:#171f1a;border-color:#303b34}
+    .stat:nth-child(2){background:#1c2922}
+    .stat:nth-child(3){background:#20291e}
+    .stat:nth-child(4){background:#1b3027}
+    .stat strong{color:var(--blue)}
+    #focus{background:#090e0c;color:#f4f5ef}
+    #focus:before{border-color:#c4f36b1c;box-shadow:0 0 0 45px #c4f36b08,0 0 0 90px #c4f36b05}
+    #focus .label{color:var(--blue)}
+    #focus .section-title{color:#f4f5ef}
+    #focus .section-title em{color:#a8d879}
+    #focus .section-intro{color:#aab5ad}
+    .focus-card,.focus-card:nth-child(n){background:linear-gradient(145deg,#1b241e,#141a16);border-color:#303b34;color:#f4f5ef}
+    .focus-card .number{color:var(--blue)}
+    .focus-card h3{color:#f4f5ef}
+    .focus-card p{color:#aab5ad}
+    .focus-card:after{color:#c4f36b}
+    .work-card,.work-card:nth-child(n){background:linear-gradient(145deg,#1c2620,#141a16);border-color:#303b34;color:#f4f5ef}
+    .work-card .label{color:var(--blue)}
+    .work-card h3{color:#f4f5ef}
+    .work-card p{color:#aab5ad}
+    .work-bottom span{color:#aab5ad}
+    .arrow{background:var(--blue);color:#121710}
+    .project-visual{border:1px solid #ffffff14}
+    .project-visual.career{background:linear-gradient(135deg,#243d2a,#527b42)}
+    .project-visual.social{background:linear-gradient(135deg,#1a382d,#39765a)}
+    .project-visual.fashion{background:linear-gradient(135deg,#30442a,#a0bb56);color:#101710}
+    .project-visual.research{background:linear-gradient(135deg,#102c24,#3c745c)}
+    .work-link{background:var(--blue);color:#121710}
+    .work-link:hover{background:#d7ff91;color:#121710}
+    .work-link.secondary{background:transparent;color:#dce8dc;border-color:#526057}
+    .work-link.secondary:hover{border-color:var(--blue);color:var(--blue)}
+    #journey{background:#151e18;border-color:#303b34}
+    #journey .journey-item{border-color:#354239}
+    #journey .section-intro,.journey-item p{color:#aab5ad}
+    .journey-item h3{color:#f4f5ef}
+    .journey-item .org{color:var(--blue)}
+    .milestones{background:#171f1a;border-color:#303b34}
+    .milestone{border-color:#303b34}
+    .milestone strong{color:#f4f5ef}
+    .milestone span{color:#aab5ad}
+    .contact-panel{background:linear-gradient(135deg,#c4f36b,#8ed9b1);color:#121710}
+    .contact-panel .label{color:#263a20}
+    .contact-panel p{color:#34452f}
+    .contact-panel:after{border-color:#17231330;box-shadow:0 0 0 35px #1723130b,0 0 0 70px #17231308}
+    .social-links a{border-color:#17231366;color:#172313}
+    .social-links a:hover{background:#17231312;border-color:#172313}
+    .contact-panel .btn{background:#121a14;color:#eaf5df}
+    .contact-panel .btn:hover{background:#263c2d;color:#fff}
+    footer{color:#9ca99f}
+    .footer-name{color:#f4f5ef}
+    @media(max-width:560px){.profile-panel{background:linear-gradient(145deg,#263c2d,#17231c)}}
+
   </style>
 </head>
 <body>
