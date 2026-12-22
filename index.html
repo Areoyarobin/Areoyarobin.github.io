@@ -180,6 +180,24 @@
     @media(max-width:800px){.visual{min-height:500px}.portrait-frame{right:8%;width:47%;height:75%}.sculpture{left:40%;top:44%}}
     @media(max-width:560px){.visual{min-height:410px}.portrait-frame{right:3%;top:5%;width:52%;height:74%;border-radius:140px 140px 18px 18px}.sculpture{left:39%;top:43%;transform:translate(-50%,-50%) rotateX(58deg) rotateZ(-28deg) scale(.78)}.visual-caption-card{left:0;bottom:0}.chip-top{right:0;top:14px}.chip-bottom{right:0;bottom:12px}}
 
+  
+    /* PREMIUM 3D ART DIRECTION — sculptural glass + brushed titanium */
+    .visual{background:radial-gradient(ellipse at 44% 48%,#173d2b44 0%,transparent 57%)}
+    .scene-glow{width:520px;height:520px;background:radial-gradient(circle,#b7ff8b22 0%,#35d97818 28%,#0c6d3c0a 52%,transparent 72%);filter:blur(14px)}
+    .sculpture{width:430px;height:430px;margin-left:-215px;margin-top:-215px;transform:rotateX(61deg) rotateZ(-34deg);animation:sculptureFloat 12s ease-in-out infinite;filter:drop-shadow(0 42px 42px #000b)}
+    .sculpture-core{inset:128px;border-radius:38%;transform:translateZ(42px) rotateZ(18deg);background:radial-gradient(circle at 28% 22%,#f4ffe9 0%,#b8d9c0 5%,#507e68 17%,#183c2b 42%,#071a12 72%,#020806 100%);border:1px solid #d9f5d45c;box-shadow:inset 14px 12px 26px #ffffff38,inset -25px -28px 42px #000c,0 0 55px #55ef9955,0 26px 55px #0009}
+    .ring{border:0;border-radius:50%;background:conic-gradient(from 18deg,#eaffd5 0deg,#718c7b 38deg,#1c382a 80deg,#a7f27e 132deg,#efffe5 174deg,#317b51 225deg,#0b2117 280deg,#b4ef91 330deg,#eaffd5 360deg);padding:0;box-shadow:0 24px 34px #000b,inset 0 2px 5px #ffffff8a,inset 0 -9px 15px #020b07b8}
+    .ring:after{content:"";position:absolute;inset:13px;border-radius:inherit;background:linear-gradient(145deg,#101a14,#07100b 62%,#243b2b);box-shadow:inset 0 8px 14px #000b,inset 0 -2px 5px #c8ffb64d}
+    .ring-one{inset:34px;transform:rotateX(68deg) rotateZ(20deg) translateZ(24px)}
+    .ring-two{inset:79px;transform:rotateY(68deg) rotateZ(-34deg) translateZ(62px)}
+    .ring-three{inset:8px;opacity:.95;transform:rotateX(74deg) rotateY(32deg) rotateZ(70deg) translateZ(-22px)}
+    .ring-three:after{inset:8px}
+    .orbit-dot{width:18px;height:18px;top:25px;right:58px;background:radial-gradient(circle at 30% 25%,#fff,#b7ff8b 24%,#39bd70 58%,#0b4229);box-shadow:0 0 0 7px #a5ff7a13,0 0 35px #75ff9c;transform:translateZ(94px)}
+    .visual-caption-card{backdrop-filter:blur(18px);background:linear-gradient(145deg,#17231deF,#0a120eeF);border-color:#a6ed8a55}
+    .visual-chip{backdrop-filter:blur(16px);border-color:#b7ef9b55}
+    @media(max-width:800px){.sculpture{width:390px;height:390px;margin-left:-195px;margin-top:-195px}.scene-glow{width:450px;height:450px}}
+    @media(max-width:560px){.sculpture{width:320px;height:320px;margin-left:-160px;margin-top:-160px}.sculpture-core{inset:96px}.ring-one{inset:25px}.ring-two{inset:57px}.ring-three{inset:6px}.ring:after{inset:10px}.ring-three:after{inset:6px}.scene-glow{width:360px;height:360px}}
+
   </style>
 </head>
 <body>
