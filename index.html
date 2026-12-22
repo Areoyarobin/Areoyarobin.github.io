@@ -176,6 +176,58 @@ body{background:var(--navy);color:var(--white);overflow-x:clip}
 @media(max-width:600px){
  .hero .role-line{max-width:100%;font-size:8px;line-height:1.9;letter-spacing:.035em}
 }
+
+/* Selected work: distinct project cards, balanced two-column composition */
+.work .projects{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:24px;
+  row-gap:24px;
+  align-items:stretch;
+}
+.work .project{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  padding:22px;
+  border:1px solid rgba(148,163,184,.2);
+  border-radius:16px;
+  background:#1E293B;
+  overflow:hidden;
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.work .project:hover{
+  transform:translateY(-4px);
+  border-color:rgba(16,185,129,.55);
+  background:#223147;
+}
+.work .project:nth-child(even){margin-top:0}
+.work .project-visual{
+  height:clamp(190px,22vw,290px);
+  flex:0 0 auto;
+  border-radius:10px;
+}
+.work .project-meta{gap:10px;flex-wrap:wrap;font-size:9px}
+.work .project h3{font-size:clamp(22px,2.2vw,31px);line-height:1.18;margin:0 0 12px}
+.work .project p{font-size:12px;line-height:1.8;max-width:none}
+.work .project-foot{align-self:flex-start;margin-top:auto;padding-top:20px}
+@media(max-width:600px){
+ .work .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .work .project{padding:12px;border-radius:12px}
+ .work .project-visual{height:145px;border-radius:8px}
+ .work .project-glyph{font-size:clamp(36px,10vw,55px);letter-spacing:-.1em}
+ .work .project-meta{font-size:7px;line-height:1.5;margin:13px 0 9px}
+ .work .project h3{font-size:17px;line-height:1.2;letter-spacing:-.045em}
+ .work .project p{font-size:10px;line-height:1.65}
+ .work .project-foot{font-size:8px;line-height:1.5;padding-top:15px}
+}
+@media(max-width:360px){
+ .work .project{padding:9px}
+ .work .project-visual{height:125px}
+ .work .project h3{font-size:15px}
+ .work .project p{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.work .project{transition:none}}
 </style>
 </head>
 <body>
@@ -199,7 +251,9 @@ body{background:var(--navy);color:var(--white);overflow-x:clip}
 <div class="project"><div class="project-visual"><span class="project-glyph">ẸGÙN</span></div><div class="project-meta mono"><span>02 / FIELD LINGUISTICS</span><span>Benin Republic · 2024</span></div><h3>Egun and Eyo Language Fieldwork</h3><p>Part of a research team that travelled to the Republic of Benin in 2024 to investigate the Egun and Eyo languages through field-based linguistic research. The work involved engaging with language in its community and cultural context.</p><span class="project-foot">Collaborative field research</span></div>
 <div class="project"><div class="project-visual"><span class="project-glyph">EN↗YO</span></div><div class="project-meta mono"><span>03 / TRANSLATION STUDIES</span><span>Academic research</span></div><h3>Translation of Nigerian Court Judgments</h3><p>Research examining accuracy issues in translating Nigerian court judgments from English into Yoruba, with attention to legal terminology, meaning transfer and linguistic precision. The study focuses on Southwestern States, particularly Osun and Oyo.</p><span class="project-foot">Research project</span></div>
 <div class="project"><div class="project-visual"><span class="project-glyph">NAME<br>STUDIES</span></div><div class="project-meta mono"><span>04 / SOCIOLINGUISTICS</span><span>Ibadan · 2020–2025</span></div><h3>Bilingual Naming Trends Among New Mothers in Ibadan</h3><p>A research project involving the collection and analysis of naming-pattern data among new mothers in Ibadan between 2020 and 2025, developed into a five-chapter academic report.</p><span class="project-foot">Linguistic research</span></div>
-</div>experience wrap" id="experience"><div class="experience-head"><div><div class="mono">05 / Experience & education</div><h2>Built through<br>different rooms.</h2></div><p>Each environment has added a new perspective on how to create, solve problems and work with people.</p></div><div class="timeline">
+</div>
+</section>
+<section class="experience wrap" id="experience"><div class="experience-head"><div><div class="mono">05 / Experience & education</div><h2>Built through<br>different rooms.</h2></div><p>Each environment has added a new perspective on how to create, solve problems and work with people.</p></div><div class="timeline">
 <div class="role"><span class="type">INDEPENDENT TECHNOLOGY · 2024–2026</span><h3>Independent Technology & Digital Solutions Specialist<br><span class="mono">Freelance</span></h3><p>Built and tested web features and tools with Python, JavaScript and React; designed websites for 57 clients; developed Python scrapers for 20+ public web sources; and documented fixes using GitHub version control.</p></div>
 <div class="role"><span class="type">DIGITAL EDUCATION · 2024–2026</span><h3>Computer & Digital Skills Instructor<br><span class="mono">Community-Based Training</span></h3><p>Trained 40 learners in computer literacy, Microsoft Office and internet use. Prepared lesson materials and assessments, and introduced foundational HTML, CSS and JavaScript.</p></div>
 <div class="role"><span class="type">ICT SUPPORT · 2022–2024</span><h3>ICT & Computer Training Assistant<br><span class="mono">Training and Educational Support</span></h3><p>Supported 60 users with document preparation, spreadsheets, presentations and online research, and provided first-line assistance with common computer issues.</p></div>
