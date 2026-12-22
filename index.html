@@ -283,6 +283,53 @@ body{background:var(--navy);color:var(--white);overflow-x:clip}
  }
  .portrait:after{-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 }
+
+/* Deep, seamless portrait-to-canvas dissolve */
+.portrait{
+  position:relative!important;
+  overflow:hidden!important;
+  background:#0F172A!important;
+  isolation:isolate!important;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 44%,rgba(0,0,0,.96) 53%,rgba(0,0,0,.78) 66%,rgba(0,0,0,.42) 80%,rgba(0,0,0,.14) 92%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 44%,rgba(0,0,0,.96) 53%,rgba(0,0,0,.78) 66%,rgba(0,0,0,.42) 80%,rgba(0,0,0,.14) 92%,transparent 100%)!important;
+}
+.portrait img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  -webkit-mask:none!important;
+  mask:none!important;
+}
+.portrait:before{
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  z-index:2!important;
+  left:-8%!important;right:-8%!important;bottom:-2px!important;
+  height:58%!important;
+  pointer-events:none!important;
+  background:linear-gradient(to bottom,rgba(15,23,42,0) 0%,rgba(15,23,42,.06) 18%,rgba(15,23,42,.28) 42%,rgba(15,23,42,.68) 70%,#0F172A 100%)!important;
+  -webkit-backdrop-filter:blur(13px)!important;
+  backdrop-filter:blur(13px)!important;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.12) 16%,rgba(0,0,0,.65) 52%,#000 100%)!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.12) 16%,rgba(0,0,0,.65) 52%,#000 100%)!important;
+}
+.portrait:after{
+  content:""!important;
+  position:absolute!important;
+  z-index:3!important;
+  inset:0!important;
+  pointer-events:none!important;
+  background:linear-gradient(to bottom,transparent 43%,rgba(15,23,42,.04) 57%,rgba(15,23,42,.18) 72%,rgba(15,23,42,.48) 88%,#0F172A 100%)!important;
+}
+@media(max-width:600px){
+ .portrait{
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 39%,rgba(0,0,0,.94) 49%,rgba(0,0,0,.7) 65%,rgba(0,0,0,.32) 82%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 39%,rgba(0,0,0,.94) 49%,rgba(0,0,0,.7) 65%,rgba(0,0,0,.32) 82%,transparent 100%)!important;
+ }
+ .portrait:before{height:64%!important;-webkit-backdrop-filter:blur(16px)!important;backdrop-filter:blur(16px)!important}
+}
 </style>
 </head>
 <body>
